@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Корочки.есть - Создать заявку</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../styles/global.css">
+    <script src="../../js/applications.js"></script>
+    <script src="../../js/auth.js"></script>
+  </head>
+  
+  <body>
+    <form class="auth-form">
+      <h1>Создать заявку на обучение</h1>
+      <div class="form-group">
+        <label for="course">Наименование курса</label>
+        <select id="course" name="course" required>
+          <option value="">Выберите курс</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="startDate">Желаемая дата начала обучения (ДД.ММ.ГГГГ)</label>
+        <input type="text" id="startDate" name="startDate" placeholder="ДД.ММ.ГГГГ" required>
+      </div>
+      <div class="form-group">
+        <label for="paymentMethod">Способ оплаты</label>
+        <select id="paymentMethod" name="paymentMethod" required>
+          <option value="">Выберите способ оплаты</option>
+          <option value="наличными">Наличными</option>
+          <option value="переводом по номеру телефона">Переводом по номеру телефона</option>
+        </select>
+      </div>
+      <button type="submit">Отправить</button>
+      <div class="auth-links">
+        <a href="/index.html">Вернуться к заявкам</a>
+      </div>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Корочки.есть - Мои заявки</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/global.css">
+    <script src="js/applications.js"></script>
+    <script src="js/auth.js"></script>
+  </head>
+  <body>
+    <div class="header">
+      <h1>Мои заявки</h1>
+      <div class="create">+ Создать заявку</div>
+      <button class="logout-btn" onclick="logout()">Выйти</button>
+    </div>
+    
+    <!-- Слайдер -->
+    <div class="slider-container">
+      <div class="slider">
+        <div class="slide active">
+          <img src="public/img/slide1.svg" alt="Слайд 1">
+        </div>
+        <div class="slide">
+          <img src="public/img/slide2.svg" alt="Слайд 2">
+        </div>
+        <div class="slide">
+          <img src="public/img/slide3.svg" alt="Слайд 3">
+        </div>
+        <div class="slide">
+          <img src="public/img/slide4.svg" alt="Слайд 4">
+        </div>
+        <button class="slider-btn prev" onclick="changeSlide(-1)">‹</button>
+        <button class="slider-btn next" onclick="changeSlide(1)">›</button>
+      </div>
+    </div>
+    
+    <div class="container" id="applications-container">
+        <!-- Заявки будут загружены здесь динамически -->
+    </div>
+    
+    <script>
+      // Слайдер
+      let currentSlide = 0;
+      const slides = document.querySelectorAll('.slide');
+      const totalSlides = slides.length;
+      
+      function showSlide(n) {
+        slides.forEach(slide => slide.classList.remove('active'));
+        currentSlide = (n + totalSlides) % totalSlides;
+        slides[currentSlide].classList.add('active');
+      }
+      
+      function changeSlide(direction) {
+        showSlide(currentSlide + direction);
+      }
+      
+      // Автоматическая смена слайдов каждые 3 секунды
+      setInterval(() => {
+        showSlide(currentSlide + 1);
+      }, 3000);
+      
+      // Инициализация слайдера
+      showSlide(0);
+    </script>
+  </body>
+</html>

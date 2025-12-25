@@ -1,0 +1,6 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="400" fill="#ffc107"/>
+  <text x="400" y="200" font-family="Arial" font-size="48" fill="black" text-anchor="middle" dominant-baseline="middle">Качественные курсы</text>
+  <text x="400" y="250" font-family="Arial" font-size="24" fill="black" text-anchor="middle" dominant-baseline="middle">Опытные преподаватели и современные методики</text>
+</svg>
+
